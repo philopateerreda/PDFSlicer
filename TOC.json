@@ -1,0 +1,123 @@
+[
+
+  {
+    "title": "Chapter 5: Matrices and Equations",
+    "start_page": 159,
+    "end_page": 186
+  },
+  {
+    "title": "Chapter 6: Eigenvalues and Eigenvectors",
+    "start_page": 187,
+    "end_page": 198
+  },
+  {
+    "title": "Chapter 7: Matrix Factorizations",
+    "start_page": 199,
+    "end_page": 242
+  },
+  {
+    "title": "Chapter 8: Matrices and Graphs",
+    "start_page": 243,
+    "end_page": 264
+  },
+  {
+    "title": "Part II: Calculus",
+    "start_page": 265,
+    "end_page": 266
+  },
+  {
+    "title": "Chapter 9: Functions",
+    "start_page": 267,
+    "end_page": 286
+  },
+  {
+    "title": "Chapter 10: Numbers, Sequences, and Series",
+    "start_page": 287,
+    "end_page": 320
+  },
+  {
+    "title": "Chapter 11: Topology, Limits, and Continuity",
+    "start_page": 321,
+    "end_page": 342
+  },
+  {
+    "title": "Chapter 12: Differentiation",
+    "start_page": 343,
+    "end_page": 370
+  },
+  {
+    "title": "Chapter 13: Optimization",
+    "start_page": 371,
+    "end_page": 404
+  },
+  {
+    "title": "Chapter 14: Integration",
+    "start_page": 405,
+    "end_page": 432
+  },
+  {
+    "title": "Part III: Multivariable Calculus",
+    "start_page": 433,
+    "end_page": 434
+  },
+  {
+    "title": "Chapter 15: Multivariable Functions",
+    "start_page": 435,
+    "end_page": 446
+  },
+  {
+    "title": "Chapter 16: Derivatives and Gradients",
+    "start_page": 447,
+    "end_page": 472
+  },
+  {
+    "title": "Chapter 17: Optimization in Multiple Variables",
+    "start_page": 473,
+    "end_page": 488
+  },
+  {
+    "title": "Part IV: Probability Theory",
+    "start_page": 489,
+    "end_page": 490
+  },
+  {
+    "title": "Chapter 18: What is Probability?",
+    "start_page": 491,
+    "end_page": 532
+  },
+  {
+    "title": "Chapter 19: Random Variables and Distributions",
+    "start_page": 533,
+    "end_page": 578
+  },
+  {
+    "title": "Chapter 20: The Expected Value",
+    "start_page": 579,
+    "end_page": 632
+  },
+  {
+    "title": "Part V: Appendix",
+    "start_page": 633,
+    "end_page": 634
+  },
+  {
+    "title": "Chapter A: It’s Just Logic",
+    "start_page": 635,
+    "end_page": 646
+  },
+  {
+    "title": "Chapter B: The Structure of Mathematics",
+    "start_page": 647,
+    "end_page": 660
+  },
+  {
+    "title": "Chapter C: Basics of Set Theory",
+    "start_page": 661,
+    "end_page": 672
+  },
+  {
+    "title": "Chapter D: Complex Numbers",
+    "start_page": 673,
+    "end_page": 680
+  }
+]
